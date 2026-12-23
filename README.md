@@ -1,6 +1,8 @@
-# orbit-releases
+# Wink releases
 
-Public Orbit desktop installers and electron-updater feeds.
+Windows and Mac installers for Wink, and the feed the app updates from.
 
-Source: https://github.com/aiedwardyi/Orbit
+- Download: [getwink.dev](https://getwink.dev)
+- Source code: [aiedwardyi/Wink](https://github.com/aiedwardyi/Wink)
+
 Publisher: Edward Yi
